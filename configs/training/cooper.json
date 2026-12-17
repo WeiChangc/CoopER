@@ -1,0 +1,103 @@
+{
+  "experiment_name": "CoopER",
+  "seed": 3407,
+  "architecture": {
+    "base_channels": 48,
+    "heads": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "expansion": 2,
+    "degradation_channels": 16,
+    "gate_beta": 0.2,
+    "detach_degradation_inputs": true,
+    "stem_kind": "statistical",
+    "stem_width": 16,
+    "stem_stat_window": 7,
+    "stem_stat_scale": 0.05
+  },
+  "data": {
+    "train": [
+      {
+        "root": "data/processed/Mayo2016_fixed_dose_v1",
+        "format": "simulation",
+        "stored_base": "x",
+        "input_base": "r",
+        "zero_view": "r",
+        "target": "x",
+        "fbp_root": "data/processed/Mayo2016_fixed_dose_fbp_reference_v1",
+        "patients": [
+          "L067",
+          "L096",
+          "L109",
+          "L143",
+          "L192",
+          "L286",
+          "L291",
+          "L310"
+        ]
+      }
+    ],
+    "validation": [
+      {
+        "root": "data/processed/Mayo2016_fixed_dose_v1",
+        "format": "simulation",
+        "stored_base": "x",
+        "input_base": "r",
+        "zero_view": "r",
+        "target": "x",
+        "fbp_root": "data/processed/Mayo2016_fixed_dose_fbp_reference_v1",
+        "patients": [
+          "L333"
+        ]
+      }
+    ],
+    "states": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "views": 4,
+    "crop_size": 128,
+    "sampling": "all",
+    "position_sampling": "shuffle"
+  },
+  "training": {
+    "batch_size": 2,
+    "learning_rate": 0.0002,
+    "weight_decay": 0,
+    "gradient_clip": 1,
+    "amp": false,
+    "validate_every": 4000,
+    "validation_batch_size": 1,
+    "log_every": 20,
+    "selection_metric": "psnr",
+    "epochs": 80,
+    "minimum_learning_rate": 1e-05
+  },
+  "loss": {
+    "mode": "bt",
+    "consistency": 0.0002,
+    "structure": 0.01,
+    "consistency_levels": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "structure_levels": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "bt_lambda": 0.05,
+    "eps": 0.0001,
+    "min_samples": 256,
+    "warmup_steps": 200,
+    "ramp_steps": 5800
+  },
+  "model": "cooper",
+  "ablation": "cooper"
+}

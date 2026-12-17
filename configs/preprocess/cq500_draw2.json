@@ -1,0 +1,43 @@
+{
+  "source_format": "array",
+  "source_template": "{patient}",
+  "reference_file": "full_hu.npy",
+  "input_base": "r",
+  "i0": 1500000.0,
+  "electronic_variance": 10.0,
+  "count_floor": 1.0,
+  "mu_water": 0.0192,
+  "projection_hu_clip": [
+    -1000,
+    3072
+  ],
+  "seed": 3408,
+  "gpu_index": 0,
+  "angles": 1152,
+  "detector_count": 672,
+  "detector_spacing_mm": 1.85,
+  "source_detector_distance_mm": 1361.2,
+  "object_detector_distance_mm": 615.18,
+  "filter_type": "ram-lak",
+  "save_every": 16,
+  "doses": [
+    0.06666666666666667,
+    0.1,
+    0.14285714285714285,
+    0.25
+  ],
+  "source_root": "data/processed/CQ500_reference_v1",
+  "output_root": "data/processed/CQ500_multidose_v1/realization_02",
+  "patients": [
+    "2",
+    "57",
+    "121",
+    "193",
+    "248",
+    "283",
+    "347",
+    "384",
+    "431",
+    "490"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "experiment": "CoopER_MSEOnly_L506",
+  "output": "outputs/evaluation/CoopER_MSEOnly_L506",
+  "seed": 3407,
+  "models": {
+    "Spectral-Residual-MSEOnly": "outputs/training/cooper_mse_only/best.pt"
+  },
+  "test": {
+    "device": "cuda",
+    "batch_size": 1,
+    "cpu_threads": 4,
+    "metric_workers": 4,
+    "window_hu": [
+      -1024,
+      3072
+    ]
+  },
+  "manifest": "data/manifests/evaluation.json"
+}

@@ -1,0 +1,33 @@
+{
+  "output_root": "data/processed/independent_views_v1",
+  "slices": 48,
+  "projection": {
+    "electronic_variance": 10.0,
+    "count_floor": 1.0,
+    "mu_water": 0.0192,
+    "projection_hu_clip": [
+      -1000,
+      3072
+    ]
+  },
+  "cohorts": [
+    {
+      "name": "Mayo_L506",
+      "root": "data/processed/Mayo2016_L506_multidose_v1",
+      "patients": [
+        "L506"
+      ],
+      "i0": 150000.0,
+      "fbp_root": "data/processed/L506_fbp_v1"
+    },
+    {
+      "name": "CQ500",
+      "root": "data/processed/CQ500_mechanism_views/realization_01",
+      "patients": [
+        "149",
+        "323"
+      ],
+      "i0": 1500000
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# 请先安装与设备匹配的 PyTorch（官方实验环境：Python 3.11 + torch 2.14.0+cu126）。
+torch>=2.4
+numpy==2.4.6
+scipy==1.17.1
+scikit-image==0.26.0
+pydicom==3.0.2
+astra-toolbox==2.5.0
+pandas==3.0.6
+matplotlib==3.11.2
+Pillow==12.3.0
+SimpleITK==2.5.6
+# 以下两项用于机制分析的 t-SNE/聚类脚本，不在 recon 环境中
+scikit-learn>=1.5
+threadpoolctl

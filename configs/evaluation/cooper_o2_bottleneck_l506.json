@@ -1,0 +1,19 @@
+{
+  "experiment": "cooper_o2_bottleneck_L506",
+  "output": "outputs/evaluation/cooper_o2_bottleneck_L506",
+  "seed": 3407,
+  "models": {
+    "Spectral-Residual-O2-Bottleneck": "outputs/training/cooper_o2_bottleneck/best.pt"
+  },
+  "test": {
+    "device": "cuda",
+    "batch_size": 1,
+    "cpu_threads": 4,
+    "metric_workers": 4,
+    "window_hu": [
+      -1024,
+      3072
+    ]
+  },
+  "manifest": "data/manifests/evaluation.json"
+}

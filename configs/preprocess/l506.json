@@ -1,0 +1,57 @@
+{
+  "source_root": "data/raw/Mayo2016",
+  "output_root": "data/processed/Mayo2016_L506_multidose_v1",
+  "source_format": "dicom",
+  "source_template": "{patient}_1_Soft",
+  "patients": [
+    "L506"
+  ],
+  "doses": [
+    0.025,
+    0.05,
+    0.06666666666666667,
+    0.1,
+    0.125,
+    0.14285714285714285,
+    0.16666666666666666,
+    0.2,
+    0.25,
+    0.3333333333333333,
+    0.4,
+    0.5
+  ],
+  "input_base": "x",
+  "i0": 150000.0,
+  "electronic_variance": 10.0,
+  "count_floor": 1.0,
+  "mu_water": 0.0192,
+  "projection_hu_clip": [
+    -1000,
+    3072
+  ],
+  "seed": 3407,
+  "gpu_index": 0,
+  "angles": 1152,
+  "detector_count": 672,
+  "detector_spacing_mm": 1.85,
+  "source_detector_distance_mm": 1361.2,
+  "object_detector_distance_mm": 615.18,
+  "filter_type": "ram-lak",
+  "save_every": 16,
+  "fbp_output_root": "data/processed/L506_fbp_v1",
+  "dose_roles": [
+    "ndct_control",
+    "unseen_below_range",
+    "seen_dose_new_patient",
+    "unseen_within_range",
+    "unseen_within_range",
+    "unseen_within_range",
+    "unseen_within_range",
+    "unseen_within_range",
+    "unseen_within_range",
+    "seen_dose_new_patient",
+    "unseen_within_range",
+    "seen_dose_new_patient",
+    "unseen_above_range"
+  ]
+}

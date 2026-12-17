@@ -1,0 +1,18 @@
+{
+  "models": [
+    {
+      "id": "cooper",
+      "evaluation": "cooper",
+      "result_name": "CoopER",
+      "name": "CoopER"
+    }
+  ],
+  "output": "outputs/paper/L506_restoration",
+  "centers": 64,
+  "display_window_hu": [
+    -160,
+    240
+  ],
+  "timing_positions_per_dose": 4,
+  "timing_warmup": 12
+}

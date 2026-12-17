@@ -1,0 +1,41 @@
+{
+  "source_root": "data/raw/Mayo2016",
+  "output_root": "data/processed/Mayo2016_fixed_dose_v1",
+  "source_format": "dicom",
+  "source_template": "{patient}_1_Soft",
+  "patients": [
+    "L067",
+    "L096",
+    "L109",
+    "L143",
+    "L192",
+    "L286",
+    "L291",
+    "L310",
+    "L333"
+  ],
+  "doses": [
+    0.05,
+    0.25,
+    0.4
+  ],
+  "input_base": "x",
+  "i0": 150000.0,
+  "electronic_variance": 10.0,
+  "count_floor": 1.0,
+  "mu_water": 0.0192,
+  "projection_hu_clip": [
+    -1000,
+    3072
+  ],
+  "seed": 3407,
+  "gpu_index": 0,
+  "angles": 1152,
+  "detector_count": 672,
+  "detector_spacing_mm": 1.85,
+  "source_detector_distance_mm": 1361.2,
+  "object_detector_distance_mm": 615.18,
+  "filter_type": "ram-lak",
+  "save_every": 16,
+  "fbp_output_root": "data/processed/Mayo2016_fixed_dose_fbp_reference_v1"
+}

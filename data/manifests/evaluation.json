@@ -1,0 +1,114 @@
+{
+  "Mayo2020": {
+    "candidate_count": 18,
+    "positions_zero_based": [
+      0,
+      1,
+      2,
+      6,
+      8,
+      9,
+      11,
+      13,
+      15,
+      17
+    ],
+    "excluded_patients": [
+      "C002",
+      "C004"
+    ],
+    "selected": [
+      {
+        "patient": "C012"
+      },
+      {
+        "patient": "C016"
+      },
+      {
+        "patient": "C021"
+      },
+      {
+        "patient": "C052"
+      },
+      {
+        "patient": "C077"
+      },
+      {
+        "patient": "C081"
+      },
+      {
+        "patient": "C099"
+      },
+      {
+        "patient": "C111"
+      },
+      {
+        "patient": "C121"
+      },
+      {
+        "patient": "C128"
+      }
+    ],
+    "sources": [
+      {
+        "root": "data/processed/Mayo2020_LDCT_B50f_1p5mm_v1",
+        "patients": [
+          "C012",
+          "C016",
+          "C021",
+          "C052",
+          "C077",
+          "C081",
+          "C099",
+          "C111",
+          "C121",
+          "C128"
+        ],
+        "format": "official",
+        "target": "x",
+        "realization": 1
+      }
+    ],
+    "states": [
+      1
+    ],
+    "calibration_patient": "C030"
+  },
+  "L506": {
+    "selected": [
+      {
+        "patient": "L506"
+      }
+    ],
+    "sources": [
+      {
+        "root": "data/processed/Mayo2016_L506_multidose_v1",
+        "patients": [
+          "L506"
+        ],
+        "format": "simulation",
+        "stored_base": "x",
+        "input_base": "r",
+        "zero_view": "r",
+        "target": "x",
+        "fbp_root": "data/processed/L506_fbp_v1",
+        "realization": 1
+      }
+    ],
+    "states": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "selection_rule": "L506 评估十二档仿真剂量。Mayo2020 主队列固定十例，按患者编号升序，C030 单列校准。"
+}

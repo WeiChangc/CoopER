@@ -1,0 +1,19 @@
+{
+  "experiment": "CoopER",
+  "output": "outputs/evaluation/CoopER",
+  "seed": 3407,
+  "models": {
+    "CoopER": "outputs/training/CoopER/best.pt"
+  },
+  "test": {
+    "device": "cuda",
+    "batch_size": 1,
+    "cpu_threads": 4,
+    "metric_workers": 4,
+    "window_hu": [
+      -1024,
+      3072
+    ]
+  },
+  "manifest": "data/manifests/evaluation.json"
+}

@@ -1,0 +1,130 @@
+{
+  "selection_rule": "原CQ500十患者固定队列，仅用于机制研究",
+  "CQ500": {
+    "candidate_count": 85,
+    "positions_zero_based": [
+      0,
+      9,
+      19,
+      28,
+      37,
+      47,
+      56,
+      65,
+      75,
+      84
+    ],
+    "excluded_patients": [
+      "18",
+      "78",
+      "109",
+      "149",
+      "196",
+      "323",
+      "368",
+      "402",
+      "417",
+      "488"
+    ],
+    "selected": [
+      {
+        "patient": "2",
+        "series": "CT 0.625mm",
+        "hemorrhage_case_label": "0"
+      },
+      {
+        "patient": "57",
+        "series": "CT 0.625mm",
+        "hemorrhage_case_label": "1"
+      },
+      {
+        "patient": "121",
+        "series": "CT PLAIN THIN",
+        "hemorrhage_case_label": "1"
+      },
+      {
+        "patient": "193",
+        "series": "CT 0.625mm",
+        "hemorrhage_case_label": "0"
+      },
+      {
+        "patient": "248",
+        "series": "CT PLAIN THIN",
+        "hemorrhage_case_label": "1"
+      },
+      {
+        "patient": "283",
+        "series": "CT PLAIN THIN",
+        "hemorrhage_case_label": "0"
+      },
+      {
+        "patient": "347",
+        "series": "CT PLAIN THIN",
+        "hemorrhage_case_label": "1"
+      },
+      {
+        "patient": "384",
+        "series": "CT PLAIN THIN",
+        "hemorrhage_case_label": "1"
+      },
+      {
+        "patient": "431",
+        "series": "CT PLAIN THIN-2",
+        "hemorrhage_case_label": "0"
+      },
+      {
+        "patient": "490",
+        "series": "CT PLAIN THIN",
+        "hemorrhage_case_label": "0"
+      }
+    ],
+    "sources": [
+      {
+        "root": "data/processed/CQ500_multidose_v1/realization_01",
+        "patients": [
+          "2",
+          "57",
+          "121",
+          "193",
+          "248",
+          "283",
+          "347",
+          "384",
+          "431",
+          "490"
+        ],
+        "format": "simulation",
+        "input_base": "r",
+        "stored_base": "r",
+        "target": "x",
+        "realization": 1
+      },
+      {
+        "root": "data/processed/CQ500_multidose_v1/realization_02",
+        "patients": [
+          "2",
+          "57",
+          "121",
+          "193",
+          "248",
+          "283",
+          "347",
+          "384",
+          "431",
+          "490"
+        ],
+        "format": "simulation",
+        "input_base": "r",
+        "stored_base": "r",
+        "target": "x",
+        "realization": 2
+      }
+    ],
+    "states": [
+      1,
+      2,
+      3,
+      4
+    ]
+  }
+}
